@@ -1,0 +1,7 @@
+Wazuh URL: https://192.168.1.92
+
+Username: admin
+
+Password: Admin@2026?
+
+Windows Agent Name: Windows11-Endpoint
